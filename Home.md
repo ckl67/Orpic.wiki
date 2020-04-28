@@ -15,7 +15,7 @@ Ci dessous le principe d'Orpic
 
 ## Introduction
 
-Bien que le serveur Orpic peut tourner sur n'importe quelle distribution Linux, je donne ici les recommandations pour l'installation cible: Raspberry
+Bien que le serveur Orpic puisse tourner sur n'importe quelle distribution Linux, je donne ici les recommandations pour l'installation cible: Raspberry
 
 ## Prérequis sur Raspberry
 
